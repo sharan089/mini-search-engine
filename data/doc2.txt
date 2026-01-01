@@ -1,0 +1,1 @@
+An inverted index maps terms to the documents that contain them.

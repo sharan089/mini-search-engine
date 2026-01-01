@@ -1,0 +1,1 @@
+Modern search engines rank documents based on relevance.
